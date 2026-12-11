@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I hope your week is going better than my soil, it has been dry since Tuesday."
+ENTRY = "I trust your week is going better than my soil, it has been dry since Tuesday."
 
 def main():
     os.makedirs("/output", exist_ok=True)
